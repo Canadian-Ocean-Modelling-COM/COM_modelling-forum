@@ -1,5 +1,5 @@
 ---
-name: Custom issue template
+name: Community of Practice Issue Template
 about: Descriptive issue template for NEMO modelling.
 title: ''
 labels: ''

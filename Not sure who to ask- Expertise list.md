@@ -2,32 +2,35 @@
 
 Here is a list of our community members who have expertise in different fields that you can use as a catalogue of whom to tag if you post an issue that needs discussion:
 
-1. General modelling questions
-Nicolas Lambert- @lambertn1984
-Paul Myers- 
+* General modelling questions
+- Nicolas Lambert- @lambertn1984
+- Paul Myers- 
 
-1. Ocean modelling
-Paul Myers
+* Ocean modelling
+- Paul Myers
 
-2. Sea ice modelling
+* Sea ice modelling
+- 
 
+* Lagrangian modelling/ Parcels
+- Caio Novais Fernandes Da Silva- @novaisc
+- Inge Deschepper - @des-inge
 
-3. Lagrangian modelling/ Parcels
-Caio Novais Fernandes Da Silva- @novaisc
+* Biogeochemical modelling
+- Inge Deschepper- @des-inge
 
-4. Biogeochemical modelling
-Inge Deschepper- @des-inge
+* Domain building
+-
 
-5. Domain building
+* Parallelisation
+- 
 
-6. Parallelisation
+* Outputs
 
-7. Outputs
+* HPC
 
-8. HPC
-
-9. River routing
-Natasha Ridenour- @ridenourn
+* River routing
+- Natasha Ridenour- @ridenourn
 
 
 10. ...

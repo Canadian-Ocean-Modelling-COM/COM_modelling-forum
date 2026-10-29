@@ -3,7 +3,7 @@
 A parameterization and science discussion hub for NEMO modellers in Canada. The github issues are written in Markdown. A quick Markdown reference guide is here to help with formatting: https://github.com/adam-p/markdown-here/wiki/markdown-cheatsheet
 
 Information documents:
-- Not sure who to ask- Expertise list
+- [Not sure who to ask- Expertise list](https://github.com/Canadian-Ocean-Modelling-COM/COM_modelling-forum/blob/main/Not%20sure%20who%20to%20ask-%20Expertise%20list.md)
 
 # Instructions for posting issues
 

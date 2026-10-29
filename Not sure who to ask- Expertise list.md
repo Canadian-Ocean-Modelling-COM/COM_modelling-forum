@@ -10,7 +10,7 @@ Here is a list of our community members who have expertise in different fields t
     - Paul Myers
 
 * Sea ice modelling
-    - 
+
 
 * Lagrangian modelling/ Parcels
     - Caio Novais Fernandes Da Silva- @novaisc
@@ -20,10 +20,10 @@ Here is a list of our community members who have expertise in different fields t
     - Inge Deschepper- @des-inge
 
 * Domain building
-    -
+
 
 * Parallelisation
-    - 
+
 
 * Outputs
 

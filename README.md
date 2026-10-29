@@ -2,6 +2,9 @@
 
 A parameterization and science discussion hub for NEMO modellers in Canada. The github issues are written in Markdown. A quick Markdown reference guide is here to help with formatting: https://github.com/adam-p/markdown-here/wiki/markdown-cheatsheet
 
+Information documents:
+- Not sure who to ask- Expertise list
+
 # Instructions for posting issues
 
 To post an issue on the forum, you should:

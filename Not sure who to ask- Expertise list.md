@@ -2,7 +2,8 @@
 
 Here is a list of our community members who have expertise in different fields that you can use as a catalogue of whom to tag if you post an issue that needs discussion:
 
-|**Name**|**Tag**| **Key Word**|
+| **Name** | **Tag** | **Key Word** |
+| -------- | -------- | -------- |
 | Paul Myers | @pmyers | ocean and sea ice modelling, high resolution, coding, NEMO modelling |
 | Nicolas Lambert | @lambertn1984 | ocean modelling, model configuration, biogeochemical modelling, coding |
 | Caio Novais Fernandes Da Silva | @novaisc | Parcels and Lagrangian modelling, coding, computer science, Machine learning |

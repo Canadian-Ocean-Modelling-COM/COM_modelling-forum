@@ -11,4 +11,5 @@ Here is a list of our community members who have expertise in different fields t
 | Inge Deschepper | @des-inge | ocean and sea ice modelling, biogeochemical modelling, Lagrangian modelling | 
 | Francis Poulin | @francispoulin | ocean dynamics, applied mathematics, numerical models |
 | Damien Ringeisen | @dringeis | Sea ice modelling |
+| Olivier Riche |  | general numerical modelling, ocean modelling, biogeochemical modelling |
 | -------- | -------- | -------- |

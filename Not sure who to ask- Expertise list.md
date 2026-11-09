@@ -10,4 +10,5 @@ Here is a list of our community members who have expertise in different fields t
 | Natasha Ridenour | @ridenourn | ocean and sea ice modelling, river routing, oxygen modelling |
 | Inge Deschepper | @des-inge | ocean and sea ice modelling, biogeochemical modelling, Lagrangian modelling | 
 | Francis Poulin | @francispoulin | ocean dynamics, applied mathematics, numerical models |
+| Damien Ringeisen | @dringeis | Sea ice modelling |
 | -------- | -------- | -------- |
